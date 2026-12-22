@@ -30633,11 +30633,14 @@
   <programme start="20261224180000 +0300" stop="20261224194500 +0300" channel="beinsports-3.tr">
     <title lang="tr">Sunderland - C. Palace</title>
   </programme>
-  <programme start="20261224180000 +0300" stop="20261224190000 +0300" channel="bein-sports-haber.tr">
+  <programme start="20261224180000 +0300" stop="20261224183000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">Haber</title>
   </programme>
   <programme start="20261224183000 +0300" stop="20261224201500 +0300" channel="beinsports-2.tr">
     <title lang="tr">İstanbulspor - Sivasspor</title>
+  </programme>
+  <programme start="20261224183000 +0300" stop="20261224190000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">Ligue 1 İlk Yarının Ardından</title>
   </programme>
   <programme start="20261224190000 +0300" stop="20261224200000 +0300" channel="beinsports.tr">
     <title lang="tr">Gamer</title>
