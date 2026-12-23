@@ -30591,7 +30591,7 @@
   <programme start="20261224143000 +0300" stop="20261224161500 +0300" channel="beinsports-3.tr">
     <title lang="tr">Brighton - Ipswich</title>
   </programme>
-  <programme start="20261224143000 +0300" stop="20261224150000 +0300" channel="bein-sports-haber.tr">
+  <programme start="20261224143000 +0300" stop="20261224164500 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">TFF 1.Lig Maç Özetleri</title>
   </programme>
   <programme start="20261224150000 +0300" stop="20261224153000 +0300" channel="beinsports.tr">
@@ -30599,9 +30599,6 @@
   </programme>
   <programme start="20261224150000 +0300" stop="20261224164500 +0300" channel="beinsports-2.tr">
     <title lang="tr">Kayserispor - Boluspor</title>
-  </programme>
-  <programme start="20261224150000 +0300" stop="20261224164500 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Beşiktaş - Ç. Rizespor</title>
   </programme>
   <programme start="20261224153000 +0300" stop="20261224171500 +0300" channel="beinsports.tr">
     <title lang="tr">T. Konyaspor - Eyüpspor</title>
