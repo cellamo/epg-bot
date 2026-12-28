@@ -30510,208 +30510,187 @@
     <display-name>TR : beINSPORTS4K</display-name>
     <display-name>TR : BeInSPORTS4K</display-name>
   </channel>
-  <programme start="20261231053000 +0300" stop="20261231071500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Paris FC - Sochaux</title>
+  <programme start="20261231054500 +0300" stop="20261231073000 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Paris FC - Le Mans</title>
   </programme>
   <programme start="20261231070000 +0300" stop="20261231080000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Spor Gecesi</title>
+    <title lang="tr">Süper Lig Maç Özetleri</title>
   </programme>
-  <programme start="20261231070300 +0300" stop="20261231084900 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Man City - Hull City</title>
-  </programme>
-  <programme start="20261231071500 +0300" stop="20261231090000 +0300" channel="beinsports-4.tr">
-    <title lang="tr">US Castanet - Marsilya</title>
-  </programme>
-  <programme start="20261231080000 +0300" stop="20261231094500 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Bursaspor - Ümraniyespor</title>
+  <programme start="20261231073000 +0300" stop="20261231091500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Lens - Le Havre</title>
   </programme>
   <programme start="20261231080000 +0300" stop="20261231090000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">Premier League Maç Özetleri</title>
   </programme>
-  <programme start="20261231084900 +0300" stop="20261231103700 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Leeds - Fulham</title>
+  <programme start="20261231081500 +0300" stop="20261231100000 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Man Utd - Sunderland</title>
   </programme>
-  <programme start="20261231090000 +0300" stop="20261231104500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Sable FC - Rennes</title>
+  <programme start="20261231083000 +0300" stop="20261231101500 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Sarıyer - F. Karagümrük</title>
   </programme>
   <programme start="20261231090000 +0300" stop="20261231100000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">beIN Sabah</title>
+    <title lang="tr">Spor Gecesi</title>
   </programme>
-  <programme start="20261231091500 +0300" stop="20261231110000 +0300" channel="beinsports.tr">
-    <title lang="tr">Amedspor - Göztepe</title>
+  <programme start="20261231091500 +0300" stop="20261231110000 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Strasbourg - Lorient</title>
   </programme>
-  <programme start="20261231094500 +0300" stop="20261231113000 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Batman P. - Antalyaspor</title>
+  <programme start="20261231093000 +0300" stop="20261231111500 +0300" channel="beinsports.tr">
+    <title lang="tr">Ç. Rizespor - Trabzonspor</title>
+  </programme>
+  <programme start="20261231100000 +0300" stop="20261231114500 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Newcastle - Nott'm Forest</title>
   </programme>
   <programme start="20261231100000 +0300" stop="20261231110000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">BSL Maç Özetleri</title>
   </programme>
-  <programme start="20261231103700 +0300" stop="20261231122000 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Bournemouth - Coventry</title>
+  <programme start="20261231101500 +0300" stop="20261231120000 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Pendikspor - Kayserispor</title>
   </programme>
-  <programme start="20261231104500 +0300" stop="20261231123000 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Riviera FC - Monaco</title>
-  </programme>
-  <programme start="20261231110000 +0300" stop="20261231124500 +0300" channel="beinsports.tr">
-    <title lang="tr">T. Konyaspor - Eyüpspor</title>
+  <programme start="20261231110000 +0300" stop="20261231124500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Troyes - Lyon</title>
   </programme>
   <programme start="20261231110000 +0300" stop="20261231120000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">beIN Manşet</title>
   </programme>
-  <programme start="20261231113000 +0300" stop="20261231130500 +0300" channel="beinsports-2.tr">
-    <title lang="tr">E. Erokspor - Bandırmaspor</title>
+  <programme start="20261231111500 +0300" stop="20261231130000 +0300" channel="beinsports.tr">
+    <title lang="tr">Beşiktaş - Başakşehir FK</title>
+  </programme>
+  <programme start="20261231114500 +0300" stop="20261231133000 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Aston Villa - Liverpool</title>
+  </programme>
+  <programme start="20261231120000 +0300" stop="20261231134500 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Batman P. - E. Erokspor</title>
   </programme>
   <programme start="20261231120000 +0300" stop="20261231130000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">Süper Lig Maç Özetleri</title>
   </programme>
-  <programme start="20261231122000 +0300" stop="20261231140300 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Liverpool - Tottenham</title>
+  <programme start="20261231124500 +0300" stop="20261231143000 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Rennes - Brest</title>
   </programme>
-  <programme start="20261231123000 +0300" stop="20261231141500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Lens - US Reipertswiller</title>
-  </programme>
-  <programme start="20261231124500 +0300" stop="20261231130100 +0300" channel="beinsports.tr">
-    <title lang="tr">Süper Lig Haftanın Golleri</title>
+  <programme start="20261231130000 +0300" stop="20261231140000 +0300" channel="beinsports.tr">
+    <title lang="tr">Muhabir Masası</title>
   </programme>
   <programme start="20261231130000 +0300" stop="20261231143000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">Gün Ortası</title>
   </programme>
-  <programme start="20261231130100 +0300" stop="20261231133100 +0300" channel="beinsports.tr">
-    <title lang="tr">Taraftar</title>
+  <programme start="20261231133000 +0300" stop="20261231151500 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Ipswich - Chelsea</title>
   </programme>
-  <programme start="20261231130500 +0300" stop="20261231144900 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Kayserispor - Boluspor</title>
+  <programme start="20261231134500 +0300" stop="20261231153000 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Antalyaspor - Bodrum FK</title>
   </programme>
-  <programme start="20261231133100 +0300" stop="20261231151500 +0300" channel="beinsports.tr">
-    <title lang="tr">Başakşehir FK - Erzurumspor FK</title>
+  <programme start="20261231140000 +0300" stop="20261231143000 +0300" channel="beinsports.tr">
+    <title lang="tr">Süper Lig Yılın İstatistikleri</title>
   </programme>
-  <programme start="20261231140300 +0300" stop="20261231154500 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Brighton - Ipswich</title>
+  <programme start="20261231143000 +0300" stop="20261231150000 +0300" channel="beinsports.tr">
+    <title lang="tr">Lejyonerler</title>
   </programme>
-  <programme start="20261231141500 +0300" stop="20261231160000 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Nice - Toulouse</title>
+  <programme start="20261231143000 +0300" stop="20261231161500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Marseille - Nice</title>
   </programme>
   <programme start="20261231143000 +0300" stop="20261231150000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">TFF 1.Lig Maç Özetleri</title>
+    <title lang="tr">Lejyonerler</title>
   </programme>
-  <programme start="20261231144900 +0300" stop="20261231163100 +0300" channel="beinsports-2.tr">
-    <title lang="tr">F. Karagümrük - Bodrum FK</title>
+  <programme start="20261231150000 +0300" stop="20261231160000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Basketbol</title>
   </programme>
-  <programme start="20261231150000 +0300" stop="20261231164500 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Kasımpaşa - Fenerbahçe</title>
+  <programme start="20261231150000 +0300" stop="20261231160000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">2026 Yılında Tenis</title>
   </programme>
-  <programme start="20261231151500 +0300" stop="20261231170000 +0300" channel="beinsports.tr">
-    <title lang="tr">Trabzonspor - Kocaelispor</title>
+  <programme start="20261231151500 +0300" stop="20261231170000 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Coventry - Brentford</title>
   </programme>
-  <programme start="20261231154500 +0300" stop="20261231173200 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Nott'm Forest - Everton</title>
+  <programme start="20261231153000 +0300" stop="20261231171500 +0300" channel="beinsports-2.tr">
+    <title lang="tr">A. Keçiörengücü - Bursaspor</title>
   </programme>
-  <programme start="20261231160000 +0300" stop="20261231174500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Stade Bordelais - Lorient</title>
+  <programme start="20261231160000 +0300" stop="20261231170000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Formula 1</title>
   </programme>
-  <programme start="20261231163100 +0300" stop="20261231181500 +0300" channel="beinsports-2.tr">
-    <title lang="tr">İstanbulspor - Sivasspor</title>
+  <programme start="20261231160000 +0300" stop="20261231170000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">2026 Yılında Formula 1</title>
   </programme>
-  <programme start="20261231164500 +0300" stop="20261231170200 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
+  <programme start="20261231161500 +0300" stop="20261231180000 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Toulouse - PSG</title>
   </programme>
-  <programme start="20261231170000 +0300" stop="20261231184500 +0300" channel="beinsports.tr">
-    <title lang="tr">Beşiktaş - Ç. Rizespor</title>
+  <programme start="20261231170000 +0300" stop="20261231180000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Ligue 1</title>
   </programme>
-  <programme start="20261231170200 +0300" stop="20261231173000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Süper Lig Raporu</title>
+  <programme start="20261231170000 +0300" stop="20261231184500 +0300" channel="beinsports-3.tr">
+    <title lang="tr">C. Palace - Bournemouth</title>
   </programme>
-  <programme start="20261231173000 +0300" stop="20261231180000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Basketbol Süper Ligi Raporu</title>
+  <programme start="20261231170000 +0300" stop="20261231180000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">2026 Yılında Dünyada Futbol</title>
   </programme>
-  <programme start="20261231173200 +0300" stop="20261231191900 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Sunderland - C. Palace</title>
+  <programme start="20261231171500 +0300" stop="20261231190000 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Mardin 1969 - Manisa FK</title>
   </programme>
-  <programme start="20261231174500 +0300" stop="20261231193000 +0300" channel="beinsports-4.tr">
-    <title lang="tr">US Oberlauterbach - Strasbourg</title>
+  <programme start="20261231180000 +0300" stop="20261231200000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Premier League</title>
+  </programme>
+  <programme start="20261231180000 +0300" stop="20261231194500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Lille - Auxerre</title>
   </programme>
   <programme start="20261231180000 +0300" stop="20261231183000 +0300" channel="bein-sports-haber.tr">
     <title lang="tr">Haber</title>
   </programme>
-  <programme start="20261231181500 +0300" stop="20261231200000 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Igdır FK - Vanspor FK</title>
+  <programme start="20261231183000 +0300" stop="20261231190000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">Süper Lig Yılın İstatistikleri</title>
   </programme>
-  <programme start="20261231183000 +0300" stop="20261231184500 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Premier League Golleri</title>
+  <programme start="20261231184500 +0300" stop="20261231203000 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Fulham - Arsenal</title>
   </programme>
-  <programme start="20261231184500 +0300" stop="20261231190000 +0300" channel="beinsports.tr">
-    <title lang="tr">Süper Lig Haftanın Golleri</title>
-  </programme>
-  <programme start="20261231184500 +0300" stop="20261231190000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Ligue 1 Haftanın Golleri</title>
-  </programme>
-  <programme start="20261231190000 +0300" stop="20261231200000 +0300" channel="beinsports.tr">
-    <title lang="tr">Gamer</title>
+  <programme start="20261231190000 +0300" stop="20261231204500 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Boluspor - Vanspor FK</title>
   </programme>
   <programme start="20261231190000 +0300" stop="20261231200000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">beIN Squad</title>
+    <title lang="tr">2026 Yılında Türk Futbolu</title>
   </programme>
-  <programme start="20261231191900 +0300" stop="20261231210300 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Arsenal - Man Utd</title>
-  </programme>
-  <programme start="20261231193000 +0300" stop="20261231211500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Lannion - Le Mans</title>
+  <programme start="20261231194500 +0300" stop="20261231213000 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Monaco - Angers</title>
   </programme>
   <programme start="20261231200000 +0300" stop="20261231210000 +0300" channel="beinsports.tr">
-    <title lang="tr">Süper Lig Maç Özetleri</title>
+    <title lang="tr">2026 Yılında Türk Sporu</title>
   </programme>
-  <programme start="20261231200000 +0300" stop="20261231214500 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Muğlaspor - A. Keçiörengücü</title>
+  <programme start="20261231200000 +0300" stop="20261231210000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">Süper Lig En Güzel 100 Gol</title>
   </programme>
-  <programme start="20261231200000 +0300" stop="20261231213000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">beIN Akşam</title>
+  <programme start="20261231203000 +0300" stop="20261231221500 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Man Utd - Sunderland</title>
+  </programme>
+  <programme start="20261231204500 +0300" stop="20261231223000 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Ümraniyespor - Sivasspor</title>
   </programme>
   <programme start="20261231210000 +0300" stop="20261231220000 +0300" channel="beinsports.tr">
-    <title lang="tr">beIN Garaj</title>
+    <title lang="tr">2026 Yılında Dünyada Spor</title>
   </programme>
-  <programme start="20261231210300 +0300" stop="20261231225000 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Chelsea - Aston Villa</title>
+  <programme start="20261231210000 +0300" stop="20261231220000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">Premier League En Güzel Goller</title>
   </programme>
-  <programme start="20261231211500 +0300" stop="20261231230000 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Saint-Pierre Milizac - PSG</title>
+  <programme start="20261231213000 +0300" stop="20261231231500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Paris FC - Le Mans</title>
   </programme>
-  <programme start="20261231213000 +0300" stop="20261231220000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">TFF 1.Lig Maç Özetleri</title>
+  <programme start="20261231220000 +0300" stop="20261231230000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Dünyada Futbol</title>
   </programme>
-  <programme start="20261231214500 +0300" stop="20261231233000 +0300" channel="beinsports-2.tr">
-    <title lang="tr">Mardin 1969 - Pendikspor</title>
+  <programme start="20261231220000 +0300" stop="20261231230000 +0300" channel="bein-sports-haber.tr">
+    <title lang="tr">2026 Yılında Ligue 1</title>
   </programme>
-  <programme start="20261231220000 +0300" stop="20261231234500 +0300" channel="beinsports.tr">
-    <title lang="tr">Galatasaray - C. Alanyaspor</title>
+  <programme start="20261231221500 +0300" stop="20261231231500 +0300" channel="beinsports-3.tr">
+    <title lang="tr">Newcastle - Nott'm Forest</title>
   </programme>
-  <programme start="20261231220000 +0300" stop="20261231221500 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Keşfet</title>
+  <programme start="20261231223000 +0300" stop="20261231233000 +0300" channel="beinsports-2.tr">
+    <title lang="tr">Bandırmaspor - Igdır FK</title>
   </programme>
-  <programme start="20261231221500 +0300" stop="20261231223100 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
-  </programme>
-  <programme start="20261231223100 +0300" stop="20261231230000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Ligue 1 İlk Yarının Ardından</title>
-  </programme>
-  <programme start="20261231225000 +0300" stop="20261231230000 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Premier League National Pride</title>
-  </programme>
-  <programme start="20261231230000 +0300" stop="20270101000000 +0300" channel="beinsports-3.tr">
-    <title lang="tr">Premier League Maç Özetleri</title>
-  </programme>
-  <programme start="20261231230000 +0300" stop="20261231234500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Coupe De France Maç Özetleri</title>
+  <programme start="20261231230000 +0300" stop="20270101000000 +0300" channel="beinsports.tr">
+    <title lang="tr">2026 Yılında Türk Futbolu</title>
   </programme>
   <programme start="20261231230000 +0300" stop="20270101000000 +0300" channel="bein-sports-haber.tr">
-    <title lang="tr">Spor Gecesi</title>
+    <title lang="tr">BSL Top 50 Hareket</title>
   </programme>
-  <programme start="20261231233000 +0300" stop="20270101003000 +0300" channel="beinsports-2.tr">
-    <title lang="tr">TFF 1.Lig Maç Özetleri</title>
-  </programme>
-  <programme start="20261231234500 +0300" stop="20270101004500 +0300" channel="beinsports.tr">
-    <title lang="tr">Süper Lig Haftanın Golleri</title>
+  <programme start="20261231231500 +0300" stop="20261231234500 +0300" channel="beinsports-4.tr">
+    <title lang="tr">Ligue 1 Maç Özetleri</title>
   </programme>
   <programme start="20261231234500 +0300" stop="20270101004500 +0300" channel="beinsports-4.tr">
-    <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
+    <title lang="tr">Chasing The Dream</title>
   </programme>
 </tv>
